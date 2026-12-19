@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
+
+<rdf:Description rdf:about='img0.jpg'
+  xmlns:et='http://ns.exiftool.org/1.0/' et:toolkit='Image::ExifTool 12.76'
+  xmlns:ExifIFD='http://ns.exiftool.org/EXIF/ExifIFD/1.0/'>
+ <ExifIFD:ExposureTime>1/250</ExifIFD:ExposureTime>
+</rdf:Description>
+
+<rdf:Description rdf:about='img1.jpg'
+  xmlns:et='http://ns.exiftool.org/1.0/' et:toolkit='Image::ExifTool 12.76'
+  xmlns:ExifIFD='http://ns.exiftool.org/EXIF/ExifIFD/1.0/'>
+ <ExifIFD:ExposureTime>1/30</ExifIFD:ExposureTime>
+</rdf:Description>
+
+<rdf:Description rdf:about='img2.jpg'
+  xmlns:et='http://ns.exiftool.org/1.0/' et:toolkit='Image::ExifTool 12.76'
+  xmlns:ExifIFD='http://ns.exiftool.org/EXIF/ExifIFD/1.0/'>
+ <ExifIFD:ExposureTime>30</ExifIFD:ExposureTime>
+</rdf:Description>
+
+<rdf:Description rdf:about='img3.jpg'
+  xmlns:et='http://ns.exiftool.org/1.0/' et:toolkit='Image::ExifTool 12.76'
+  xmlns:ExifIFD='http://ns.exiftool.org/EXIF/ExifIFD/1.0/'
+  xmlns:XMP-exif='http://ns.exiftool.org/XMP/XMP-exif/1.0/'>
+ <ExifIFD:ExposureTime>0.5</ExifIFD:ExposureTime>
+ <XMP-exif:ExposureTime>0.5</XMP-exif:ExposureTime>
+</rdf:Description>
+
+<rdf:Description rdf:about='img4.jpg'
+  xmlns:et='http://ns.exiftool.org/1.0/' et:toolkit='Image::ExifTool 12.76'
+  xmlns:ExifIFD='http://ns.exiftool.org/EXIF/ExifIFD/1.0/'>
+ <ExifIFD:ExposureTime>1/15</ExifIFD:ExposureTime>
+</rdf:Description>
+
+<rdf:Description rdf:about='a.tif'
+  xmlns:et='http://ns.exiftool.org/1.0/' et:toolkit='Image::ExifTool 12.76'
+  xmlns:ExifIFD='http://ns.exiftool.org/EXIF/ExifIFD/1.0/'>
+ <ExifIFD:ExposureTime>1/640</ExifIFD:ExposureTime>
+</rdf:Description>
+
+<rdf:Description rdf:about='b.tif'
+  xmlns:et='http://ns.exiftool.org/1.0/' et:toolkit='Image::ExifTool 12.76'
+  xmlns:ExifIFD='http://ns.exiftool.org/EXIF/ExifIFD/1.0/'>
+ <ExifIFD:ExposureTime>2.5</ExifIFD:ExposureTime>
+</rdf:Description>
+</rdf:RDF>
